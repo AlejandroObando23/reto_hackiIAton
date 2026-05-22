@@ -1,0 +1,9 @@
+codigo,descripcion,tipo,precio_maximo_acordado
+R001,Faro delantero derecho,Insumo,120.00
+R002,Faro trasero derecho,Insumo,90.00
+R003,Parachoques delantero,Insumo,250.00
+R004,Radiador,Insumo,180.00
+R005,Capot,Insumo,300.00
+MO01,Mano de obra - Enderezada frontal,Honorario,150.00
+MO02,Mano de obra - Pintura frontal,Honorario,100.00
+MO03,Mano de obra - Cambio faro trasero,Honorario,40.00

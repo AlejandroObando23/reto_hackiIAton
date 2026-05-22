@@ -1,0 +1,13 @@
+{
+    "id_siniestro": "SIN-2026-05-998",
+    "fecha_reporte": "2026-05-20",
+    "vehiculo": "Toyota Corolla 2022",
+    "placa": "ABC-1234",
+    "descripcion_accidente": "El conductor reporta que al frenar de emergencia en un semáforo, colisionó frontalmente a baja velocidad contra el vehículo de adelante.",
+    "danos_reportados": [
+        "Abolladura en parachoques delantero",
+        "Rotura de faro delantero derecho",
+        "Leve deformación en el capot"
+    ],
+    "zona_impacto": "Frontal"
+}
